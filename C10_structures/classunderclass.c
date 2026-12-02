@@ -17,6 +17,6 @@ int main() {
     };
 
     //when we have to create a class under class we do not rewrite the objects
-    // we simplu nest it 
+    // we simply nest it 
     return 0;
 }
