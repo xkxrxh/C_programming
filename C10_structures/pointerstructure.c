@@ -11,12 +11,8 @@
 
 
 int main() {
-    pokemon pikachu;
-    pikachu.hp = 60;
-    pikachu.attack = 70;
-    pikachu.speed = 100;
-    pikachu.tier = 'A';
-    strcpy(pikachu.name,"HamzaAliMazari");
+    pokemon pikachu = {60,100,70,'A',"HamzaAliMazari"};
+    
     // int* x -> stores the address of integer value 
     pokemon* x = &pikachu;
     printf("%p\n", &pikachu.hp);

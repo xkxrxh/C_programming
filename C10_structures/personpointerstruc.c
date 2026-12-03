@@ -1,7 +1,7 @@
 #include <stdio.h>
 #include <string.h>
 
-typedef struct person{
+ typedef struct person{
     int age;
     float weight;
 }person;
