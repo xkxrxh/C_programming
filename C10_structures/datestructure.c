@@ -8,7 +8,7 @@ int main() {
         char month[10];
     }d1,d2;
 
-
+ 
     scanf("%d %s %d",&d1.date, &d1.month, &d1.year);
     scanf("%d %s %d",&d2.date, &d2.month, &d2.year);
     printf("Date 1: %d %s %d",d1.date, d1.month, d1.year);

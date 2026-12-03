@@ -8,7 +8,7 @@ typedef struct pokemon{   //user defined data type
         int speed;
         int attack;
         char tier;  //S,A,B,C,D
-         
+          
     }pokemon;
 
 void fun(pokemon p){
@@ -21,7 +21,7 @@ int main() {
 
     pokemon pikachu;
     pikachu.hp = 60;
-    change(pikachu);
+    change(pikachu); 
     printf("%d",pikachu.hp);
 
     return 0;
