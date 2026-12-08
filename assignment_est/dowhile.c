@@ -1,0 +1,13 @@
+#include <stdio.h>
+
+int main() {
+    
+    int i=10;
+    do{
+        printf("The value of i is: %d\n", i);
+
+    }while(i<=5);
+    printf("loopexecuted");
+
+    return 0;
+}
