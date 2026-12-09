@@ -4,12 +4,13 @@ int main() {
     
     int r1,c1,r2,c2;
     printf("Enter the row and coloumn of matrix 1: ");
-    scanf("%d %d",r1,c1);
+    scanf("%d %d",&r1,&c1);
     printf("Enter the row and coloumn of matrix 2: ");
-    scanf("%d %d",r2,c2);
+    scanf("%d %d",&r2,&c2);
 
     if(c1 != r2){
         printf("The given matrices cant be multiplied!!");
+        return 0;
     }
 
     int A[r1][c1], B[r2][c2], C[r1][c2];
@@ -17,13 +18,13 @@ int main() {
     printf("Enter the elements of matrix 1: ");
     for(int i = 0;i<r1;i++){
         for(int j=0;j<c1;j++){
-            printf("%d ",A[r1][c1]);
+            scanf("%d ",&A[r1][c1]);
         }
     }
     printf("Enter the elements of matrix 2: ");
     for(int i = 0;i<r2;i++){
         for(int j=0;j<c2;j++){
-            printf("%d ",B[r2][c2]);
+            scanf("%d ",&B[r2][c2]);
         }
     }
 

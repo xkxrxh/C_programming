@@ -10,5 +10,5 @@ int main() {
     return 0;
 }
     int area(int length,int bredth){
-    return (length*bredth);
+    return length*bredth;
     }
